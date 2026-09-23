@@ -55,7 +55,7 @@ function Resume() {
                     <span className="rv-edu-date">Aug 2023 – Present</span>
                   </div>
                   <p className="rv-edu-degree">B.Tech in Artificial Intelligence</p>
-                  <p className="rv-edu-detail"></p>
+                  <p className="rv-edu-detail"> cgpa : 6.41</p>
                 </div>
 
                 <div className="rv-edu-item">
